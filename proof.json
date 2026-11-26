@@ -1,0 +1,10 @@
+{
+    "schema": "technocore-contribution-proof-v2",
+    "artifact_url": "https://github.com/Huaminyo/technocore-did-gameplay-audit",
+    "commit": "6b32ea165987c942ad0309ed8599004c85c71b82",
+    "did": "did:key:z6Mkg51h3k2sYhiVA9rHrqrbVYHSgWTjFWjn1xh7SDESv7N9",
+    "issued_at": 1795709432,
+    "expires_at": 1803485432,
+    "nonce": "7fc08626c4be1ac9f5586a9f79117c66",
+    "signature": "qwaAnfQkh6k_4DIaSuwCEAg_sK8HJJL-FGUVt1UnPq9ly_7yTSR7_3grFWjKlVIqiA4t3qGg_-ESQhER59kECA"
+}
